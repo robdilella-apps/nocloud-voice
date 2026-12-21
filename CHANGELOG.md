@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.2
+- New app icon: the NoCloud wave (a crossed-out cloud with a sound wave). It also supports Android's themed icons.
+- Nothing else changed. Installs over 0.3.1 and keeps your settings, dictionary, and model.
+
 ## 0.3.1 (update recommended for everyone on 0.3.0)
 - Fixed the first-time model download. The Hugging Face repo that hosts the Parakeet model replaced its files on 2026-11-07, so 0.3.0's size and checksum checks rejected every new download. 0.3.1 downloads from pinned commits that match its checksums. Models you already downloaded keep working.
 - Long dictations are much faster. Audio is cut at natural pauses into 10–20 s pieces, and each finished piece is transcribed in the background while you keep talking. When you tap ✓, only the last piece is left. Before, the whole recording was processed in one pass, which got slower faster than the recording got longer.
