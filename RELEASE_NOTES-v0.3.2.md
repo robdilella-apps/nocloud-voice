@@ -3,7 +3,7 @@
 On-device voice typing for Android phones, now with its own app icon. Dictation works the same as in 0.3.1.
 
 **Download:** `NoCloud-Voice-0.3.2.apk` (below, under Assets)
-**SHA-256:** `APK_SHA256`
+**SHA-256:** `a5abf9bda2340752b81b7da927fbc2cc3bbafac1715cbb6c1249ff6a43ee28c6`
 **Signing:** debug-signed, same key and package as 0.3.1, so it installs over 0.3.1 as an update and keeps your settings, dictionary, and model. Android will warn you before installing; that's expected for sideloaded apps.
 
 ### What's new
